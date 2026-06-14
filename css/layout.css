@@ -1,0 +1,26 @@
+.l-container {
+    max-width: 860px;
+    width: 100%;
+    margin: 0 auto;
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.l-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.l-main {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.l-footer {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border-light);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
